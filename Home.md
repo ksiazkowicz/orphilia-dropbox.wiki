@@ -4,7 +4,9 @@
 
 
 **Independent**
+
 No matter what platform are you using (PowerPC, ARM or maybe x86) - Your Linux PC would have no trouble with running Orphilia. It's script-based and doesn't require recompiling. 
 
 **Open**
+
 Orphilia is open-source, which means you can modify, fork, commit patches, improve and redistribute it without any copyright infringements until you follow the MIT license.
