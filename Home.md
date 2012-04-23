@@ -1,4 +1,4 @@
-![logo](https://github.com/ksiazkowicz/orphilia-dropbox/raw/master/master/branding/orphilia.png)
+![logo](https://github.com/ksiazkowicz/orphilia-dropbox/raw/master/branding/orphilia.png)
 
 **Orphilia** is an open-source Dropbox client written in Python. Project's main goal is to provide an open-source desktop Dropbox client for platforms, that aren't supported (for example, Haiku). Orphilia is script-based which makes it platform-independent. It's written using Dropbox SDK from [here](https://www.dropbox.com/developers/reference/sdk), which has been integrated into Orphilia's source code and is not required for installation.
 
