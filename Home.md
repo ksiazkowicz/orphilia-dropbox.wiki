@@ -14,3 +14,13 @@ Orphilia is open-source, which means you can modify, fork, commit patches, impro
 ##Tips & Tricks##
 ###Limiting upload or download speed###
 **Orphilia** uses max upload and download if you don't limit it. To limit the speed, use **trickle**: http://www.tuxradar.com/content/control-your-bandwidth-trickle
+
+###I want to use my own Dropbox App keys
+go to https://www.dropbox.com/developers/apps and create your own Dropbox app
+then open the file orphiliaclient/client.py
+and change these lines:
+
+	APP_KEY = 'your App key'
+	APP_SECRET = 'your App secret'
+ 
+After that run 'orphilia.py --configuration' and click on the URL it gives you to confirm your access to Dropbox.
